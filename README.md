@@ -570,21 +570,6 @@ Third-party baseline implementations remain subject to their respective original
 
 ---
 
-## Citation
-
-If you use UA-SafeNav in your research, please cite the corresponding manuscript:
-
-```bibtex
-@inproceedings{uasafenav2026,
-  title  = {UA-SafeNav: Dual-Branch Uncertainty and Unsafe-State Detection for Safe UAV Navigation in Urban Environments},
-  author = {Arafat, Yeasin and Lahlali, Chaimae and Mahamud, Md Shakib and Jabir, Masud and Zamir, Muhammad},
-  year   = {2026}
-}
-```
-
-The final bibliographic information will be updated after publication.
-
----
 
 ## Contact
 
