@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.env
+.venv/
+venv/
+env/
+conda-env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials / secrets
+*.pem
+*.key
+*.rsa
+id_rsa*
+*.token
+credentials*
+secrets*
+
+# Model checkpoints
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+*.pt
+*.pth
+checkpoints/
+models/
+
+# Raw / processed datasets
+datasets/
+data/
+dataset/
+raw_data/
+processed_data/
+
+# Large experiment outputs
+logs/
+outputs/
+cache/
+tmp/
+temp/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Generated intermediate files
+*_history.csv
+*_log_scores.csv
+*_predictions.csv
+
+# LaTeX temporary files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
